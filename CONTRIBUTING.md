@@ -1,103 +1,34 @@
-# Contributing to Horizon Client 
+# Contributing to Horizon Client
 
-Welcome!
+Want to help make Horizon Client better? We welcome contributions from developers, Minecraft enthusiasts and anyone interested in helping the project grow. Whether you're fixing bugs, improving existing features, suggesting new ideas or developing something completely new, every contribution is appreciated.
 
-Please read our [Code of Conduct] to keep our community approachable and respectable.
+Horizon Client is an ongoing project, and there's always room for improvements, new features and fresh ideas. We encourage the community to get involved, share feedback and help us build a better experience for everyone.
 
-## New Contributor Guide
+## What You Can Contribute
 
-To familiarize yourself with the project, please read the [README]. Here are some resources to help you get started with open-source contributions:
+There are plenty of ways to contribute to Horizon Client, including:
 
-- [Finding ways to contribute to open-source on GitHub]
-- [Setting up Git]
-- [GitHub flow]
-- [Collaborating with pull requests]
-- [The Rust Book]
-- [The `cargo` CLI]
+- **Bug Fixes:** Find and fix issues that affect the client's performance, stability or functionality.
+- **New Features:** Help introduce new modules, tools and features that improve the overall experience.
+- **Improvements:** Improve existing systems, optimise code and make the client more efficient.
+- **Suggestions:** Share ideas for features, improvements or changes you'd like to see.
+- **Documentation:** Help improve guides, instructions and project documentation.
+- **Testing:** Test new features, identify problems and report bugs before releases.
 
 ## Getting Started
 
-### Issues
+You can start by checking existing issues, finding something you'd like to work on and making your own improvements. If you have an idea for a new feature or have discovered a bug, feel free to open an issue so it can be discussed.
 
-#### Creating a New Issue
+## Submitting Contributions
 
-If you come across an issue or have a feature request for Horizon Client, please [search if a related issue has already been reported]. If no relevant issue exists, you can open a new issue using the appropriate [issue form].
+Once you've finished making your changes, you can submit a pull request for review. Please provide a clear description of what you've changed, why the changes are needed and any relevant issues your contribution addresses.
 
-#### Solving an Issue
+All contributions may be reviewed before being merged into the project. Additional changes or adjustments may be requested to ensure everything meets the project's standards.
 
-To find an issue that interests you, you can browse through our [existing issues] and use the available `labels` to narrow down your search (See [Labels] for more information). As a general rule, if you find an issue you want to work on, you are welcome to open a PR with a fix.
+## Join the Project
 
-### Making Changes
+Horizon Client is built with the help of AI and community contributions. We appreciate everyone who takes the time to help develop, improve, test and support the project.
 
-#### Making Changes Locally
+Whether you're an experienced developer or just getting started, your ideas and contributions are welcome.
 
-This project is a pure Rust [`Cargo`] workspace (edition 2024). Make sure you have a
-recent Rust toolchain (`rustc` **1.97+**) installed before proceeding - the easiest way
-is via [rustup].
-
-To make changes locally, follow these steps:
-
-1. Clone the repository: `git clone https://github.com/SinlessWall/Horizon-Client`
-2. Navigate to the project directory: `cd HorizonClient`
-3. Configure your system environment for Horizon Client development:
-   1. Install a Rust toolchain that supports edition 2024: `rustup toolchain install stable`
-   2. Freya renders with [Skia]; on Linux you may also need system libraries such as a C
-      compiler, `pkg-config`, and the usual GUI/graphics dev packages. See the
-      [Freya setup guide] for platform-specific prerequisites.
-
-### Running
-
-The app crate is `HorizonClient_app`:
-
-- `cargo run -p oneclient_app` - Runs the **HorizonClient** desktop application.
-- `cargo build --release -p HorizonClient_app` - Builds an optimized release binary.
-
-After you finish making your changes and committed them to your branch, run
-`cargo fmt` and `cargo clippy` to fix style inconsistencies and catch lints.
-
-### Packaging
-
-Installers are built with [cargo-packager] (config in
-`packages/HorizonClient_app/Cargo.toml` under `[package.metadata.packager]`):
-
-- `cargo install cargo-packager --locked`
-- `cargo build --release -p HorizonClient_app`
-- `cargo packager --release -p HorizonClient_app --formats <nsis|app,dmg|deb,appimage>`
-
-Releases are cut by dispatching the `HorizonClient Release Build` GitHub Actions
-workflow. See the **Packaging / Releasing** section of the [README] for details
-and per-OS prerequisites.
-
-### Pull Request
-
-Once you have finished making your changes, create a pull request (PR) to submit them.
-
-- Fill out the template to help reviewers understand your changes and the purpose of your PR.
-- If your change is user-facing, add a change file with `knope document-change`, or create `.changeset/<anything>.md` by hand:
-  ```md
-  ---
-  default: patch
-  ---
-
-  # Fixed the thing players noticed
-  ```
-  Use `patch` for fixes, `minor` for features and `major` for breaking changes. The title becomes your line in the release notes. PRs without one fail the `Changeset Check` unless a maintainer labels them `no changeset`.
-- If you are addressing an existing issue, don't forget to [link your PR to the issue].
-- Enable the checkbox to [allow maintainer edits] so that the branch can be updated for merging.
-- Once you submit your PR, a team member will review your proposal. They may ask questions or request additional information.
-- You may be asked to make changes before the PR can be merged, either through [suggested changes] or pull request comments. You can apply suggested changes directly through the UI. For other changes, you can make them in your fork and commit them to your branch.
-- As you update your PR and apply changes, [mark each conversation as resolved].
-- If you run into any merge issues, refer to this [git tutorial] to help you resolve merge conflicts and other issues.
-
-### Your PR is Merged!
-
-Congratulations! 🎉🎉 Horizon Client thanks you for your contribution! ✨
-Once your PR is merged, your changes will be included in the next release.
-
-### Common Errors
-
-#### macOS errors with Xcode command line tools
-
-Build errors can occur when the Xcode command line tools are not installed or not in your `PATH`.
-
-Run `xcode-select --install` in the terminal to install them. If they are already installed, ensure that macOS is updated to the latest version available.
+**Thank you for supporting Horizon Client and helping us take the project further!**
