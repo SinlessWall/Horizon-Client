@@ -1,108 +1,39 @@
-<div align="center">
+# 🌅 Horizon Client
 
-<img src=".github/media/RepoBanner.png" alt="Repository Banner" />
+**A modern Minecraft client built for performance, customisation and an improved gameplay experience.**
 
-# OneClient  |  OneLauncher
-The monorepo containing the code for OneLauncher, OneClient, and their core backend.
+Horizon Client is a custom Minecraft client developed using **OneClient as its foundation**, with the goal of creating a unique, modern and feature-rich experience for Minecraft players.
 
-OneClient is a Minecraft client featuring fully 100% open-source components, offering many packaged and pre-configured mods in one click.
+The project is developed with the assistance of AI, which helps with building, improving, customising and expanding the client. From interface improvements to new features and code optimisations, AI plays an important role throughout the development process.
 
-</div>
+## ✨ About Horizon Client
 
-## Installing
+Horizon Client aims to bring together useful Minecraft features, a clean interface and a smooth user experience in one application. The project focuses on creating a client that is easy to use, visually appealing and continuously improving.
 
-You can install the latest release of OneClient from our website: [https://polyfrost.org/projects/oneclient](https://polyfrost.org/projects/oneclient)
-as well as our [GitHub releases](https://github.com/Polyfrost/OneLauncher/releases/latest).
+With a focus on customisation and functionality, Horizon Client is being developed to offer players a more personalised Minecraft experience.
 
-| Windows (x86_64) | macOS (Intel & Apple Silicon) | Linux (x86_64)                                          |
-|------------------|-------------------------------|---------------------------------------------------------|
-| Installer 🔄      | DMG 🔄                        | AppImage 🔄                                             |
-|                  | App Bundle 🔄                 | DEB                                                     |
-|                  |                               | RPM                                                     |
-|                  |                               | *[RPM (COPR)](https://copr.fedorainfracloud.org/coprs/polyfrost/OneClient/) 🔄 |
-|                  |                               | [AUR](https://aur.archlinux.org/packages/oneclient-bin)|
-|                  |                               | Flatpak|
+## 🤖 AI-Assisted Development
 
-> 🔄 = Has support for autoupdating built-in
+Horizon Client is developed with the help of AI. AI tools are used to assist with writing code, developing features, improving existing systems, troubleshooting issues and refining the overall client.
 
-<details>
+While AI assists throughout development, the project is focused on building a functional and polished application rather than simply generating code.
 
-<summary><h3>Flatpak Installation</h3></summary>
+## 🛠️ Development
 
-On most big distros, you can just double-click the .flatpak file to install it. You can also:
-1. First, navigate to the folder the .flatpak was downloaded in: (e.g. Downloads)
-```
-cd Downloads
-```
-2. You can then install the package: (change filename with the one you downloaded)
-```
-flatpak install ./OneClient_2.11.0_linux_x86_64.flatpak 
-```
-</details>
-<details>
+- **Project Name:** Horizon Client
+- **Base Client:** OneClient
+- **Development:** AI-assisted
+- **Language:** Rust
+- **Repository:** GitHub
 
-<summary><h3>COPR Installation</h3></summary>
+## 📌 Contributing
 
-On supported distributions (RHEL, Fedora, etc.), you can make use of the Fedora COPR instead of using the AppImage or manually installing the RPM file.
-1. First, you have to enable the repository:
-```
-sudo dnf copr enable polyfrost/OneClient
-```
-2. You can then install the package:
-```
-sudo dnf install oneclient-bin
-```
+Contributions, suggestions, bug reports and feature requests are welcome. If you're interested in helping Horizon Client grow, check out our contributing guide to learn how you can get involved.
 
-</details>
+## 📢 Future Development
 
-## Contributing
+Horizon Client is an ongoing project, with new ideas, improvements and features planned as development continues. The goal is to keep improving the client, expanding its capabilities and creating something the Minecraft community can enjoy.
 
-We welcome contributions! Please read our [contributing guidelines](CONTRIBUTING.md) before getting started.
+---
 
-
-### Requirements
-
-The project targets **Rust 1.97** or later. You can install Rust via [rustup](https://rustup.rs/).
-
-
-### Building & Running
-
-```sh
-# Run the app
-cargo run -p oneclient_app
-
-# Build a release binary
-cargo build -p oneclient_app --release
-```
-
-
-### Packaging / Releasing
-
-Installers are produced with [**cargo-packager**](https://github.com/crabnebula-dev/cargo-packager)
-(the standalone bundler spun out of the Tauri bundler). Config lives in
-[`packages/oneclient_app/Cargo.toml`](./packages/oneclient_app/Cargo.toml) under
-`[package.metadata.packager]`.
-
-```sh
-cargo install cargo-packager --locked
-
-# Build the binary, then bundle it for the current OS:
-cargo build --release -p oneclient_app
-cargo packager --release -p oneclient_app --formats <targets>
-#   Windows: nsis      macOS: app,dmg      Linux: deb,appimage
-```
-
-
-### Versioning
-
-The workspace shares a single version, defined in the root [`Cargo.toml`](./Cargo.toml) under `[workspace.package]`.
-
-Versions and release notes come from [Knope](https://knope.tech) change files in [`.changeset/`](./.changeset).
-Add one per user-facing change with `knope document-change` (installed via `cargo install knope`). The
-`OneClient Release Build` workflow consumes them, bumps the version, writes [`CHANGELOG.md`](./CHANGELOG.md),
-and uses the new entry as the GitHub release body, which is what the launcher's changelog page shows.
-
-
-## Code signing
-
-This program uses free code signing provided by [SignPath.io](https://signpath.io?utm_source=foundation&utm_medium=github&utm_campaign=0install), and a certificate by the [SignPath Foundation](https://signpath.org?utm_source=foundation&utm_medium=github&utm_campaign=0install). We thank them very much to their contributions to OSS software!
+**Horizon Client — A new perspective on Minecraft.**
