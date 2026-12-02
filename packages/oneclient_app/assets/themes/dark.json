@@ -1,14 +1,14 @@
 {
-  "name": "PolyGlass Dark",
+  "name": "Horizon Dark",
   "colors": {
     "light": false,
-    "page": "#11171C",
-    "page_elevated": "#151C22",
-    "card": "#1A2229",
-    "component": "#1A2229",
+    "page": "#0F0B16",
+    "page_elevated": "#151020",
+    "card": "#1C1528",
+    "component": "#231B31",
     "border": "#FFFFFF1A",
-    "text": "#D5DBFF",
-    "text_secondary": "#757883",
-    "accent": "#2B4BFF"
+    "text": "#F4EAE4",
+    "text_secondary": "#9C90A6",
+    "accent": "#FF7A3D"
   }
 }
